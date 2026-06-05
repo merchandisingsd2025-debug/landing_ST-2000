@@ -541,7 +541,7 @@ html {
         padding: 19px 28px;
     }
     #section-simulator {
-    scroll-margin-top: -50px; 
+    scroll-margin-top: -50px; }
     .sim-product-img {
         right: 28px;
         top: -28px;
@@ -811,4 +811,4 @@ margin: 0;
             .bottom-svg-link { height: auto; aspect-ratio: 1440/252; }
  
         .hero-badge { width: 336px; height: 93px; margin: 0 auto; opacity: 0; transform: translateY(200px); animation: badgeRiseUp 1.2s cubic-bezier(0.25, 0.85, 0.25, 1) forwards; animation-delay: 1s; position: relative; z-index: 1; }
-        @keyframes badgeRiseUp { 0% { opacity: 0; transform: translateY(200px); } 100% { opacity: 1; transform: translateY(0); } }}
+        @keyframes badgeRiseUp { 0% { opacity: 0; transform: translateY(200px); } 100% { opacity: 1; transform: translateY(0); } }

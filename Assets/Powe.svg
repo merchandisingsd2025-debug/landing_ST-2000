@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62.87 45.46">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #fff;
+        stroke-width: 2px;
+      }
+
+      .cls-1, .cls-3 {
+        fill: #212222;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <g id="Layer_4" data-name="Layer 4">
+    <g>
+      <path class="cls-2" d="m61.87,12.23v19.92c0,.65-.53,1.18-1.18,1.18h-2.75v.52c0,2.44-1.98,4.43-4.43,4.43H5.44c-2.45,0-4.44-1.99-4.44-4.43V10.53c0-2.44,1.99-4.43,4.44-4.43h48.07c2.45,0,4.43,1.99,4.43,4.43v.52h2.75c.65,0,1.18.53,1.18,1.18Z"/>
+      <rect class="cls-3" x="19.02" width="21.25" height="43.39"/>
+      <polygon class="cls-1" points="16.7 27.13 34.44 1.96 30.73 19.08 42.59 19.08 23.09 44.46 28.87 27.34 16.7 27.13"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 904.81 948">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#radial-gradient);
+        mix-blend-mode: lighten;
+      }
+
+      .cls-2 {
+        fill: none;
+        isolation: isolate;
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="452.4" cy="474" fx="452.4" fy="474" r="463.33" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b5ff00"/>
+      <stop offset=".12" stop-color="#95f42c" stop-opacity=".82"/>
+      <stop offset=".3" stop-color="#68e46b" stop-opacity=".58"/>
+      <stop offset=".47" stop-color="#43d7a0" stop-opacity=".37"/>
+      <stop offset=".64" stop-color="#26cec9" stop-opacity=".21"/>
+      <stop offset=".78" stop-color="#11c6e6" stop-opacity=".09"/>
+      <stop offset=".91" stop-color="#04c2f8" stop-opacity=".02"/>
+      <stop offset="1" stop-color="#00c1ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g class="cls-2">
+    <g id="Layer_2" data-name="Layer 2">
+      <g id="Layer_1-2" data-name="Layer 1">
+        <rect id="Gradient" class="cls-1" width="904.81" height="948"/>
+      </g>
+    </g>
+  </g>
+</svg>
